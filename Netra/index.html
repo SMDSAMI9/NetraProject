@@ -7,17 +7,58 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-<h2>Netra Project</h2>
+    <header class="topbar">
+        <!--Brand Section -->
+<div class="brand">
+    <div class="brand-logo">N</div>
+<div>
+    <h1>NETRA</h1>
+    <p>ROBOT MISSION CONTROL</p>
+</div>
+<!-- Navigation Section -->
+<nav>
+    <ul>
+        <li><a href="#dashboard">dashboard</a></li>
+        <li><a href="#fleet">Fleet</a></li>
+        <li><a href="#telemetry">Telemetry</a></li>
+        <li><a href="alerts">Alerts</a></li>
+    </ul>
+</nav>
+<!-- Status + Clock -->
+<div class="header-right">
+    <span id="online-dot"></span>
+    <span>SYSTEM ONLINE </span>
+    <strong id="clock">--:--:--</strong>
+</div>
+<!-- Dispatch Section -->
+ <button class="dispatch-open" type="button">Dispatch Mission </button>
     </header>
-    <main>
-<p>Welcome to the Netra Project</p>
-<h2>Time </h2>
-<p id="current-time ">Loading...</p>
-    </main>
-    <footer>
-<p>&copy;2026 Netra Project.All rights reserved</p>
-    </footer>
+    <!--Main Comtent Section-->
+    <main class ="page">
+        <!--Display Fleet Statistics-->
+        <section class="kpi-grid">
+            <articale class="kpi-card">
+                <span>ROVER ONLINE</span>
+                <h2 id="omline-count">6/6</h2>
+                <p>Active Rover Units</p>
+            </articale>
+            <article class="kpi-card">
+                <span>AVG BATTERY LEVEL</span>
+                <h2 id="battery-level">85%</h2>
+                <p>Fleet battery level</p>
+            </article>
+            <article class="kpi-card">
+                <span> OPEN ALERTS</span>
+                <h2 id="Alerts">3</h2>
+                <p> Requried Attention</p>
+            </article>
+            <article class="kpi-card">
+                <span> DISTANCE TODAY</span>
+                <h2 id="Distance-covered">12KM</h2>
+                <p> Total Simulated Distance </p>
+            </article>
+        </section>
+    </main>   
     <script src="script.js"></script>
 </body>
 </html>

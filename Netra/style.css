@@ -1,13 +1,141 @@
-h2{
-    text-align: center;
-    color: brown;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 24px;
-    border: 3px solid yellow;
-    border-radius: 10px;
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
 }
-p{
-    text-align: center;
-    color: black;
-    font-size: 18px;
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background:#08111f ;
+    color: #edf4ff;
+    font-family: Arial , sans-serif;
+    min-height: 100vh;
+}
+button,input,select{
+    font-family: inherit;
+}
+
+button {
+    background: #287ee8;
+    border: 0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer ;
+    font-weight: bold;
+}
+button :hover {
+    background: #1765c3;
+}
+.topbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 82px;
+    gap: 20px;
+    padding: 15px 4%;
+    background: #111f34;
+    border-bottom: 1px solid #2a3d59;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    gap:12px;
+}
+.brand-logo{
+    background: #287ee8;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 23px;
+    font-weight: bold;
+}
+.brand h1{
+    color: #58a5ff;
+    letter-spacing: 3px;
+}
+.brand p{
+    font-size: 9px;
+    color: #91a8c5;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+}
+nav li{
+    list-style: none;
+}
+nav a{
+    color: #aebed3;
+    font-size: 14px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: #54a5ff;
+}
+.header-right{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #39d6a0;
+    font-size: 11px;
+}
+.online-dot{
+    width: 9px;
+    height: 9px;
+    background: #3ad6a0;
+    border-radius: 50%;
+
+}
+#clock{
+    color: white;
+    margin-left: 10px;
+    font-family: monospace;
+}
+/* Styles for the main content area */
+.page{
+    padding: 35px 4%;
+}
+.page p {
+    color: #91a8c5;
+}
+/* Style for kpi-grid */
+.kpi-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    margin-bottom: 30px;
+}
+/* Style for kpi-card*/ 
+.kpi-card {
+    padding: 22px;
+    transition: .2s;
+
+}
+.kpi-card , .panel{
+    background: #14243a;
+    border: 1px solid #2a4262;
+    border-radius:12px;
+}
+
+.kpi-card:hover{
+    border-color: #438cff;
+    transform: translateY(-3px);
+}
+
+.kpi-card span{
+    color: #91a8c5;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+.kpi-card h2{
+    color: #54a5ff;
+    font-size: 29px;
+    margin: 14px 0 8px;
+}
+.kpi-card p {
+    font-size: 12px;
+    color: #91a8c5;
 }
